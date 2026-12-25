@@ -54,7 +54,25 @@ export default function App() {
             <strong>AI Dev Compass</strong> — Built to help developers pick the right AI tool and
             get set up without guesswork.
           </span>
-          <span>Checklist progress is stored privately in your browser&apos;s localStorage.</span>
+          <span style={{ display: 'inline-flex', flexWrap: 'wrap', gap: 14, alignItems: 'center' }}>
+            <a
+              href="https://github.com/yuvrajdeshmukh2468-ai/ai-dev-compass/issues/new?template=suggest-tool.md"
+              target="_blank"
+              rel="noreferrer"
+              style={{ color: 'var(--accent)', fontWeight: 600 }}
+            >
+              Suggest a Tool / Fix ↗
+            </a>
+            <a
+              href="https://github.com/yuvrajdeshmukh2468-ai/ai-dev-compass"
+              target="_blank"
+              rel="noreferrer"
+              style={{ color: 'var(--text-secondary)' }}
+            >
+              GitHub Repo
+            </a>
+            <span>Progress saved locally in browser.</span>
+          </span>
         </div>
       </footer>
     </div>

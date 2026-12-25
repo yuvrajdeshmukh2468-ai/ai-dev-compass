@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuvrajdeshmukh2468-ai.github.io/ai-dev-compass/sitemap.xml
